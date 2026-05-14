@@ -14,3 +14,4 @@
 # File in local repo is: AddressPoint_20260514.csv
 
 raw_addresses_filename = r"AddressPoint_20260514.csv"
+raw_columns_treatment_filename = r"RAW_COLUMNS_TREATMENT_V1.json"
